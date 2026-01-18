@@ -1,3 +1,4 @@
+# POST /stats/save
 This endpoint accepts POST requests only, taking a JSON object in the following format for each entity to edit: `"entityID entityType columnToEdit": "newDataforCell"`. In practice, this would look like:
 ```
 {
