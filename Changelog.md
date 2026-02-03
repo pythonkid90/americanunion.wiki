@@ -1,5 +1,14 @@
 # Changelog
 
+## Jan 14, 2026 - v0.4.0
+- Added functionality to edit names of entities by converting to an index-based rather than name-based ID system, resulting in much code and JSON refactoring
+- Manually added Gametopia to stats list and map as new row creation is not ready yet
+- Fixed all known bugs, specifically concerning formatting issues after saving an edit to the nation stats table
+
+## Jan 7, 2026 - v0.3.1
+- Realized that pushing the last update resulted in Railway Volume data being reset because apparently I needed to put /app/data rather than /data in Railway, so manual change of the stats.json to fix it.
+- Added Back4App idea to README
+
 ## Jan 7, 2026 - v0.3.0
 - Completely overhauled and colorized the homepage into a final-ish state
 - Added AUT/DGD editor, but with no saving yet
