@@ -1,5 +1,11 @@
 # Changelog
 
+## Feb 3, 2026 - v0.5.2
+- Fixed edge-case bugs in case stats.json does not exist (should form it from the older, hardcoded stats.json), or when the monthly stats randomization occurs (I forgot to convert the date back to a string after adding 30 days)
+
+## Feb 3, 2026 - v0.5.1
+- Updated uv.lock to be up-to-date with pyproject.toml so it will actually build
+
 ## Feb 3, 2026 - v0.5.0
 - Way better data sanitizing when submitting new nation stats
 - A great refactor and reorganization across the document, including requirements.txt being replaced by pyproject.toml, CSS and JS code being split into their own documents with new directories, a partial rewrite of the save stats API, and more
@@ -38,10 +44,11 @@
 - Moved data to Railway volumes so it persists (UPDATE: Or so I thought...)
 
 ## Dec 28, 2025 - v0.1.2
-Removed the Python virtual environment (.venv) to hopefully fix deployment issues on Railway.
+- Removed the Python virtual environment (.venv) to hopefully fix deployment issues on Railway
 
 ## Dec 28, 2025 - v0.1.1
-Added README.md and MIT license.
+- Added README.md and MIT license.
 
 ## Dec 28, 2025 - v0.1.0
-Initial commit. Has a fully functioning nation stats table that automatically calculates representatives and updates wealth/population every month to a JSON file, in addition to a world map.
+- Initial commit
+- Has a fully functioning nation stats table that automatically calculates representatives and updates wealth/population every month to a JSON file, in addition to a world map.
