@@ -1,5 +1,16 @@
 # Changelog
 
+## Feb 3, 2026 - v0.5.0
+- Way better data sanitizing when submitting new nation stats
+- A great refactor and reorganization across the document, including requirements.txt being replaced by pyproject.toml, CSS and JS code being split into their own documents with new directories, a partial rewrite of the save stats API, and more
+- A currently unused Python/Rust internal API for election generation
+- A few static routes allowing you to access robots.txt, stats.json, and more
+- The ability to add, delete, and recolor the background of rows (unions/nations) in the nation stats table in order to complete the CRUD interface
+- An editable union representative ratio that has been added to the representatives column
+- Made it so that the monthly stat randomization will occur whenever a new user visits rather than simply on server restart
+- Stats loaded into memory should sync with stats.json on page load and page change to prevent 2 users overwriting each other
+- A REST API with GET, POST, and DELETE requests (documented in this wiki) that allow edits of the nation stats without visiting the webpage
+
 ## Jan 14, 2026 - v0.4.0
 - Added functionality to edit names of entities by converting to an index-based rather than name-based ID system, resulting in much code and JSON refactoring
 - Manually added Gametopia to stats list and map as new row creation is not ready yet
