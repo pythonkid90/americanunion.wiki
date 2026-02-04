@@ -1,0 +1,2 @@
+# DELETE /stats/delete/<entity_type>/<row_id>
+A simple delete request endpoint. Input the entity type (unions or nations) and the row ID (in the order shown on the nation stats website), and send a delete request to the resulting endpoint.
