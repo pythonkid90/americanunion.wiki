@@ -1,5 +1,19 @@
 # Changelog
 
+## Feb 12, 2026 - v0.6.1
+- Updated uv.lock with pyproject.toml because I forgot again
+
+## Feb 12, 2026 - v0.6.0
+- Fixed various minor bugs regarding new delete system
+- Fixed bug where union names overwrite nations in the member list of other unions
+- Updated pyproject.toml with new version number and description
+- Reorganized/refactored even more stuff
+- Added protected internal endpoint for raw unprotected changes to stats.json (to use it in your own server, change the hash variable to the hash of the password of your choice generated with Werkzeug's generate_password_hash)
+- Added favicon for website pages
+- Added last 5 backups for stats.json as well as permanent monthly backups
+- Updated README features and roadmap
+- Made representative count read-only (you can only edit the ratio and members to auto-calculate the reps), made 0:1 rep. ratio always N/A and vice versa
+
 ## Feb 3, 2026 - v0.5.2
 - Fixed edge-case bugs in case stats.json does not exist (should form it from the older, hardcoded stats.json), or when the monthly stats randomization occurs (I forgot to convert the date back to a string after adding 30 days)
 
