@@ -1,4 +1,14 @@
 # Changelog
+Please note all dates are in PST.
+
+## Feb 13, 2026 - v0.7.0
+- Updated README
+- Fixed font weight and size on AUT/DGD links at bottom of stats
+- Fixed edge case handling for numeric data cleaning, like for wealths
+- Made new union rows display the representative column in the right way rather than just "0"
+- Added upload and download buttons for colony-map with upload API endpoint
+- Added colony-map backups in the exact same way as stats.json backups
+- Reorganized backups folders into a neater hierarchy with the addition of map backups
 
 ## Feb 12, 2026 - v0.6.1
 - Updated uv.lock with pyproject.toml because I forgot again
@@ -8,7 +18,7 @@
 - Fixed bug where union names overwrite nations in the member list of other unions
 - Updated pyproject.toml with new version number and description
 - Reorganized/refactored even more stuff
-- Added protected internal endpoint for raw unprotected changes to stats.json (to use it in your own server, change the hash variable to the hash of the password of your choice generated with Werkzeug's generate_password_hash)
+- Added protected internal endpoint for raw unprotected changes to stats.json (to use it in your own server, change the hash variable to the hash of the password of your choice generated with Werkzeug's generate_password_hash but do not leave generate_password_hash code in)
 - Added favicon for website pages
 - Added last 5 backups for stats.json as well as permanent monthly backups
 - Updated README features and roadmap
@@ -35,9 +45,10 @@
 - Added functionality to edit names of entities by converting to an index-based rather than name-based ID system, resulting in much code and JSON refactoring
 - Manually added Gametopia to stats list and map as new row creation is not ready yet
 - Fixed all known bugs, specifically concerning formatting issues after saving an edit to the nation stats table
+- Updated README
 
 ## Jan 7, 2026 - v0.3.1
-- Realized that pushing the last update resulted in Railway Volume data being reset because apparently I needed to put /app/data rather than /data in Railway, so manual change of the stats.json to fix it.
+- Realized that pushing the last update resulted in Railway Volume data being reset because apparently I needed to put /app/data rather than /data in Railway, so manual change of the stats.json to fix it (v0.2.0 did not actually save it)
 - Added Back4App idea to README
 
 ## Jan 7, 2026 - v0.3.0
@@ -55,7 +66,7 @@
 - Made visible an unfinished website homepage linking to nation stats, AUTs, and DGDs (the latter two are on Google Docs)
 - Added .gitignore so that things such as the venv don't mess with the repo
 - Allowed permanent edits to be made to cells on the nation stats table just by clicking on them, excluding the name column and column headers
-- Moved data to Railway volumes so it persists (UPDATE: Or so I thought...)
+- Moved data to Railway volumes so it persists (Or so I thought...)
 
 ## Dec 28, 2025 - v0.1.2
 - Removed the Python virtual environment (.venv) to hopefully fix deployment issues on Railway
