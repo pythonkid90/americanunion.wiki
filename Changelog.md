@@ -1,6 +1,9 @@
 # Changelog
 Please note all dates are in PST.
 
+## Feb 13, 2026 - v0.7.1
+- Made colony-map referred to as colony-map.png rather than having no file extension and being downloaded as such
+
 ## Feb 13, 2026 - v0.7.0
 - Updated README
 - Fixed font weight and size on AUT/DGD links at bottom of stats
