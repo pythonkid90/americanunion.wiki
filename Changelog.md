@@ -6,7 +6,7 @@ Please note all dates are in PST.
 - Fixed font weight and size on AUT/DGD links at bottom of stats
 - Fixed edge case handling for numeric data cleaning, like for wealths
 - Made new union rows display the representative column in the right way rather than just "0"
-- Added upload and download buttons for colony-map with upload API endpoint
+- Added upload and download buttons for colony-map with upload API endpoint (moved colony-map to /data so it persists)
 - Added colony-map backups in the exact same way as stats.json backups
 - Reorganized backups folders into a neater hierarchy with the addition of map backups
 
