@@ -43,6 +43,7 @@ Please note all dates are in PST.
 - Made it so that the monthly stat randomization will occur whenever a new user visits rather than simply on server restart
 - Stats loaded into memory should sync with stats.json on page load and page change to prevent 2 users overwriting each other
 - A REST API with GET, POST, and DELETE requests (documented in this wiki) that allow edits of the nation stats without visiting the webpage
+- Updated README with new site changes
 
 ## Jan 14, 2026 - v0.4.0
 - Added functionality to edit names of entities by converting to an index-based rather than name-based ID system, resulting in much code and JSON refactoring
