@@ -1,9 +1,9 @@
-# The American Union Official Website - Wiki
+# The American Union Website - Wiki
 I am making a website for the fictional American Union that has been constructed on Google Docs over the past year. Made using Flask and a good amount of other backend Python that integrates with it, as well as HTML, CSS, and JS of course. Uses JSON for the stats data. Still a work in progress!
-The site makes use of many backend API endpoints, but I have decided to expose them to the public so that the frontend is not necessary.
 
+The site makes use of many backend API endpoints, and although they were not originally made with direct usage in mind, I have made them safe for the most part so I have decided to document them for public use.
 
-## Current Features
+## Website Features
 - A brutalist and colorful website homepage linking to nation stats, document creator, AUTs, and DGDs (the latter two are on Google Docs)
 - A nation stats page having global population, global wealth, unions, nations, and a map, with auto-updating counts. Stats for unions and nations are easily editable, including the name and background color. You can add and delete new rows.
 - A full REST API (documented in the GitHub wiki) to edit the nation stats page, with GET, POST, and DELETE requests. There is also a password-protected internal endpoint that allows raw unfiltered edits.
