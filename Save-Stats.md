@@ -5,7 +5,7 @@ This endpoint accepts POST requests only, taking a string in the format of a JSO
 There is no limit on the cells to change in each call.
 
 ### IDs
-IDs are sequential, starting from 0, in the order shown on the /stats webpage and /data/stats.json, and nations and unions do not share the same ID numbering. To create a new row, simply add all columns of the row in a single request, with the ID being `newCellAfter[ID of entity you want the new row to precede]`. 
+IDs are sequential, starting from 0, in the order shown on the /stats webpage and /data/stats.json, and nations and unions do not share the same ID numbering. To create a new row, simply add all columns of the row in a single request, with the ID being `newCellAfter[ID OF ENTITY THE NEW ROW WILL PRECEDE]`. 
 
 ### Columns
 Allowed column names are `Name`, `Leader`, `Reserve`, `Reps.`, `Rep. Ratio`, `Military`, `Land`, `Members`, `Partial Members` and `Other` for unions, and `Name`, `Leader`, `Wealth`, `Citizens`, `Military`, `Location/Land`, `Other`, and `Background` for nations.
@@ -26,7 +26,7 @@ Should be title case, although this is not enforced.
 Both of these columns must be in the format `$numberT` or simply `number`, where `number` is a 2-decimal float representing the liquid assets reserve amount of the entity in trillions. Decimal count is not enforced.
 
 ### Reps.
-It is always a whole number (integer) separated by commas every 3 digits. However, editing this number will do nothing as it is auto-calculated from the members. This column is still useful though as `Rep. Ratio` can be modified by `Reps.` by passing the ratio at the end of the new data in the format `(Citizen to Rep Ratio: [REP. RATIO]:1)`. You can technically also set the "1" to another number in the ratio, although it will automatically be converted
+It is always a whole number (integer) separated by commas every 3 digits. However, editing this number will do nothing as it is auto-calculated from the members. This column is still useful though as `Rep. Ratio` can be modified by `Reps.` by passing the ratio at the end of the new data in the format `(Citizen to Rep Ratio: [REP. RATIO]:1)`. It is also allowed to  set the "1" in the ratio to another number, although it will immediately be converted to the closest `:1` ratio for consistency across unions, readability, and also that the ratio only stores one number.
 
 ### Rep. Ratio
 Takes a whole number, not comma-separated. Used to calculate `Reps.` by dividing the total member population by the ratio.
