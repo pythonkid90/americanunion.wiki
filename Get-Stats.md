@@ -2,7 +2,9 @@
 
 Takes no data, arguments, or headers, and returns a JSON file of the current nation stats. This file is read-only and is the exact same file used internally, so should update automatically with changes.
 
-Example output:
+## Example
+This is a possible output that this endpoint could return.
+
 ```json
 {
     "last_updated": "2025-11-01",
