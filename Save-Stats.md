@@ -1,11 +1,11 @@
-# POST /stats/save
-This endpoint accepts POST requests only, taking a string in the format of a JSON object in the following format for each entity to edit: `"entityID entityType columnToEdit": "newDataforCell"`. It can both update cells and create new rows.
+# PUT /stats/save
+This endpoint accepts PUT requests only (no longer POST), taking a string in the format of a JSON object in the following format for each entity to edit: `"entityID entityType columnToEdit": "newDataforCell"`. It can no longer create new rows.
 
 ## General Info
 There is no limit on the cells to change in each call.
 
 ### IDs
-IDs are sequential, starting from 0, in the order shown on the /stats webpage and /data/stats.json, and nations and unions do not share the same ID numbering. To create a new row, simply add all columns of the row in a single request, with the ID being `newCellAfter[ID OF ENTITY THE NEW ROW WILL PRECEDE]`. 
+IDs are sequential, starting from 0, in the order shown on the /stats webpage and /data/stats.json, and nations and unions do not share the same ID numbering.
 
 ### Columns
 Allowed column names are `Name`, `Leader`, `Reserve`, `Reps.`, `Military`, `Land`, `Members`, `Partial Members` and `Other` for unions, and `Name`, `Leader`, `Wealth`, `Citizens`, `Military`, `Location/Land`, `Other`, and `Background` for nations.
@@ -52,13 +52,5 @@ Here is an example of data that could be passed to the endpoint.
 "0 Unions Reps.": "thispartdoesn'tmatter (Rep Ratio: 100000:1)", 
 "0 Unions Members.": "Desemar, Medilli, AMERICA NATION (Partial)", 
 "8 Nations Other": "See THE UCN ELECTIONS (DGD LIST). Dani Bryony is dead, but only for this API example. Don't worry, he's still alive and well as the UCN leader in reality."
-"newCellAfter8 Nations Name": "AMERICA NATION",
-"newCellAfter8 Nations Leader": "Donald Turnip",
-"newCellAfter8 Nations Wealth": "The correct format is something like $1.03T, but my code should parse this okay so you can put whatever here.",
-"newCellAfter8 Nations Citizens": "5000M",
-"newCellAfter8 Nations Military": "BIGGEST MILITARY EVER. MURICA",
-"newCellAfter8 Nations Location/Land": "I don't know what to put here that's funny",
-"newCellAfter8 Nations Other": "This is America, the land of the free and the home of the expensive!",
-"newCellAfter8 Nations Background": "#FF0000"
 }
 ```
